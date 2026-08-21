@@ -1,0 +1,78 @@
+======================================================================
+  🚀 AI & DX 핵심 정책·기술 실무 브리핑 (TOP 10) - 2026-08-21
+======================================================================
+총 선별 기사: 10건 | 최고 점수: 25.0점
+======================================================================
+
+[1위] [AI] [배종찬의 보안 빅데이터] 중국의 대만 침공, 군대 아닌 AI 해킹
+ ⭐ 추천 점수: 25.0점 | 출처: 보안뉴스 (2026-08-17)
+ 🏷️ 키워드: 빅데이터, 보안, ai, 해킹, 데이터
+ 📝 요약: [배종찬의 보안 빅데이터] 중국의 대만 침공, 군대 아닌 AI 해킹 보안뉴스
+ 🔗 링크: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Qc0N0NHV2WVNGY0ZKUXFYU21idjlyS0xnWG83SVhMYk1lLVJnaDFlNVBEUmJBNnlBbHU4WXFLYUxXV3VFZFZpd3kyVnRsZFdXNmhaMzFiTi04d05ZdVE?oc=5
+----------------------------------------------------------------------
+
+[2위] [AI] 포스코DX, 물류 포워딩 AX 전환…RPA·AI 자동화 솔루션 출시
+ ⭐ 추천 점수: 24.0점 | 출처: 페로타임즈 (2026-04-13)
+ 🏷️ 키워드: dx, 자동화, rpa, ax, ai
+ 📝 요약: 포스코DX, 물류 포워딩 AX 전환…RPA·AI 자동화 솔루션 출시 페로타임즈
+ 🔗 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE10VXVsVnVGVWZna1VRYUxHSTdCLWJGR2xyN2FnVkFrOWZvQThLclZ1TUVpRnA5SE9rUjdGazlNS3lQYThDNVNOY01VU0lqU0YwcHBaSmF1eHFLdmNzWkZEREhDVjM0d0RuODdJQw?oc=5
+----------------------------------------------------------------------
+
+[3위] [생성형 AI] 생성형 AI와 빅데이터가 바꾸는 중국어 학습… ‘맞춤형 에듀테크’ 시대 개막
+ ⭐ 추천 점수: 22.0점 | 출처: 뉴스N연합 (2026-08-19)
+ 🏷️ 키워드: ai, 빅데이터, 생성형 ai, 데이터
+ 📝 요약: 생성형 AI와 빅데이터가 바꾸는 중국어 학습… ‘맞춤형 에듀테크’ 시대 개막 뉴스N연합
+ 🔗 링크: https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CTXFoSTE5TlFaT29HN1JrczV1Ulpub1VuWXBlYnhMRkhMeWpoczZUMmQwR1pyWE5KZEsxZXFpTmY1UWxfSWFlelNn?oc=5
+----------------------------------------------------------------------
+
+[4위] [AI] 서울시, AI·클라우드 시대 공공 사이버보안 역량 강화 ‘보안 콘퍼런스·개인정보보호 워크숍’ 개최
+ ⭐ 추천 점수: 22.0점 | 출처: 한국강사신문 (2026-08-10)
+ 🏷️ 키워드: 클라우드, 개인정보, 사이버보안, 보안, ai
+ 📝 요약: 서울시, AI·클라우드 시대 공공 사이버보안 역량 강화 ‘보안 콘퍼런스·개인정보보호 워크숍’ 개최 한국강사신문
+ 🔗 링크: https://news.google.com/rss/articles/CBMicEFVX3lxTE9feHM1dlA2N3B0T3VMbUdObGpxUTNuMWdJbmxrS0p5bkpIbS1INndKT2J0elhRWF8tWUdwclVYbnFwWGZ4RVhvcm03VEJCdXUyOHBwSkJaek9mSnVnWHBjRmhnMTc1Tzg3bmJqNlZaRTg?oc=5
+----------------------------------------------------------------------
+
+[5위] [AI] 포스코DX, AI·RPA 결합한 ‘R대리’로 국제물류 업무 자동화 혁신
+ ⭐ 추천 점수: 22.0점 | 출처: 주간현대 (2026-04-16)
+ 🏷️ 키워드: dx, 자동화, rpa, 업무 자동화, ai
+ 📝 요약: 포스코DX, AI·RPA 결합한 ‘R대리’로 국제물류 업무 자동화 혁신 주간현대
+ 🔗 링크: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YWll4Z1JRbWNrbFctWW5SbGxxTlI3ZXlVUHBCYlhHRzlLcEpRVE5FMm14NXJtYmYzdlhUNzRDcWpYNE9WeVBfYw?oc=5
+----------------------------------------------------------------------
+
+[6위] [AI] 구글 클라우드, 신한투자증권 AI 에이전트 플랫폼 구축 지원…금융 AX 확대
+ ⭐ 추천 점수: 21.0점 | 출처: 금융경제플러스 (2026-08-18)
+ 🏷️ 키워드: ai, 클라우드, ax, ai 에이전트
+ 📝 요약: 구글 클라우드, 신한투자증권 AI 에이전트 플랫폼 구축 지원…금융 AX 확대 금융경제플러스
+ 🔗 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZm5mbTEzaG5GaXA2TEJHR1F1Tl8tUmhtVUJQa3k4cl9XVGxqOFlrUWtuYWllZnFRRm1qbUVobm5MS0VXaVVzWF9KQXljVUUxbDI3SFprZExLYWJGUjBYRlk2d2xQN280MUdKbw?oc=5
+----------------------------------------------------------------------
+
+[7위] [AI] 구글클라우드, 신한투자증권 차세대 AI 에이전트 플랫폼 구축…금융 AX 박차
+ ⭐ 추천 점수: 21.0점 | 출처: 지디넷코리아 (2026-08-18)
+ 🏷️ 키워드: ai, 클라우드, ax, ai 에이전트
+ 📝 요약: 구글클라우드, 신한투자증권 차세대 AI 에이전트 플랫폼 구축…금융 AX 박차 지디넷코리아
+ 🔗 링크: https://news.google.com/rss/articles/CBMiVkFVX3lxTE82Z0ZDM1VLTFFnTUtjcjdLUVAtTVJWd3l0dXp6NWZ5dlBSVHBMSXBKRDRfUERxdjVwOHFDUklCNzVmd2dVZDVKUFhSWnJBZUdQckdVVXJ3?oc=5
+----------------------------------------------------------------------
+
+[8위] [AI] 포스코DX, 국산 AI 반도체 활용해 산업현장 비정형 데이터 분석 플랫폼 개발
+ ⭐ 추천 점수: 21.0점 | 출처: 포스코그룹 뉴스룸 (2026-08-18)
+ 🏷️ 키워드: dx, ai, 데이터 분석, 데이터
+ 📝 요약: 포스코DX, 국산 AI 반도체 활용해 산업현장 비정형 데이터 분석 플랫폼 개발 포스코그룹 뉴스룸
+ 🔗 링크: https://news.google.com/rss/articles/CBMixAJBVV95cUxPQUNTdWp6RHRfaXpmb1FEZTlLeUQ5OFZIUzVnQ1kyWEZUYnJ4b3c5RjhEUWRrekpCaUo1WjBUdEM1R3MxTk4tUHZDZVNITjZBdUZhSUFLM2w5NWtuSlV0R0lSdE9rallHUHVFWl9IWmJGVEtGcGJHdk1UUHlreGNTcUFERlVVUkJVM3pvVFl3Nm5FVWk1blVVUjJmTFpxTWhNd0w5YktITUJxbGxqRVhJdmFTTXJ3Q3h1WWdWMFRVUHlvdFhpbkpaTUpRUm5xSXAyaFVQQnJBVHJRTjMwWFE0YjNyWXlHNDF6TW9Xc0d2dmJXd056Nk5PWVMxV2ZUWVliYTR2emtwdWxiaFRpaHRIN1RLT1h3c1JhS0FBeFpTM2tvaDQ5d05RS0F2SDRVUFhrSG4wdUlieVZtU0x6NVBPTGFtLXQ?oc=5
+----------------------------------------------------------------------
+
+[9위] [생성형 AI] [전문가 기고]생성형 AI 확산과 제조·유통 기업의 디지털 전환(DX): 중소기업은 무엇을 준비해야 하는가?
+ ⭐ 추천 점수: 21.0점 | 출처: 중앙뉴스 (2026-08-17)
+ 🏷️ 키워드: ai, dx, 생성형 ai, 디지털 전환
+ 📝 요약: [전문가 기고]생성형 AI 확산과 제조·유통 기업의 디지털 전환(DX): 중소기업은 무엇을 준비해야 하는가? 중앙뉴스
+ 🔗 링크: https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbTJhVlF0NFE5djlQdHliM3YzZEg4MGhEc0RmeTJHb1hfdTFUaTl0LUFDX09wbVRVN2ZxYmlaV0pwN3lUUjJscHdmSG5IekhVTXpwUjVZY0hqOGZPZ2ZsSTd5VG5KLWxjSkJmTdIBb0FVX3lxTE5NcWFpQ091cG1nSnpaU2VvLV8zWDFNZ2RGb012S0tHcmhuWHZLS0VhSHAyQzVwVmRmTVFiaVc0WHVVOUJFd0FmcEx3THJTNzR0ZVh6REk0TS0yVjA5QWVZMGV2bXl2aWhRN2cwa1lrVQ?oc=5
+----------------------------------------------------------------------
+
+[10위] [AI] “인공지능은 보안이다”... 카이스트 ‘2026 Security@KAIST Fair’ 개최
+ ⭐ 추천 점수: 20.0점 | 출처: 보안뉴스 (2026-08-19)
+ 🏷️ 키워드: security, 인공지능, ai, 보안
+ 📝 요약: “인공지능은 보안이다”... 카이스트 ‘2026 Security@KAIST Fair’ 개최 보안뉴스
+ 🔗 링크: https://news.google.com/rss/articles/CBMicEFVX3lxTE1RYnNLSVR4YWhoQnNiM3lXN3dEQlhaWjh5ZloxRm1mUmc1WHZOcmRGbFNHUnpleWZNT2h4ai0xaGpQSXJscGtUTk5Ud0FpXzNFd1NReUpDSVdNUFZtOHFQRjFnMHBlY3Bidl84cmVQT3k?oc=5
+----------------------------------------------------------------------
+
+본 리포트는 자동 수집 및 정제 시스템에 의해 생성되었습니다.
+======================================================================

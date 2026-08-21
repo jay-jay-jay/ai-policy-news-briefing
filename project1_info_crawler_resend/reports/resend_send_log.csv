@@ -1,0 +1,4 @@
+﻿send_id,recipient,subject,status,resend_id,sent_at,error_message
+SEND_5E818941,preview_mode@example.com,🚀 [AI & DX 브리핑] 2026년 08월 20일 핵심 정책·기술 리포트,PREVIEW_MODE,,2026-08-20 17:04:06,Preview mode active (ENABLE_REAL_EMAIL_SEND=false or RESEND_API_KEY missing)
+SEND_F1815707,anna1307@gbsa.iceu.kr,🚀 [AI & DX 브리핑] 2026년 08월 20일 핵심 정책·기술 리포트,FAILED,,2026-08-20 17:15:44,No module named 'resend'
+SEND_EBD1DC74,anna1307@gbsa.iceu.kr,🚀 [AI & DX 브리핑] 2026년 08월 20일 핵심 정책·기술 리포트,SUCCESS,47d8c8b1-bf5d-43e8-a54a-e4095d07b230,2026-08-20 17:16:10,

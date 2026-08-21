@@ -1,0 +1,25 @@
+# 환경변수 및 보안 파일 (절대 커밋 금지)
+.env
+*.env
+*.env.local
+
+# Python 캐시 및 빌드 파일
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# 압축 파일
+*.zip
+*.tar.gz
+
+# IDE 및 OS 임시 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
